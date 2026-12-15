@@ -1,0 +1,12 @@
+CATATAN PENGGUNAAN ARTIFICIAL INTELLIGENCE (AI)
+
+Dalam pengerjaan tugas Echo Client-Server menggunakan Python, kami memanfaatkan AI sebagai alat bantu pembelajaran.
+
+Bentuk penggunaan AI:
+
+Membantu memahami konsep komunikasi client-server.
+Membantu memahami penggunaan protokol TCP.
+Membantu menjelaskan fungsi kode Python.
+Membantu menyusun dokumentasi dan memperbaiki kesalahan penulisan.
+
+AI digunakan sebagai alat bantu, sedangkan proses pengerjaan, pengujian, dan pemahaman program tetap dilakukan oleh anggota kelompok.

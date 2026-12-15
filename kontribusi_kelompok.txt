@@ -1,0 +1,13 @@
+KONTRIBUSI KELOMPOK
+
+Dalam pengerjaan tugas ini, setiap anggota kelompok berkontribusi dalam menyelesaikan project Echo Client-Server.
+
+Pembagian kontribusi:
+
+Dila: Membantu pembuatan dan pengujian program server.py.
+Siska: Membantu pembuatan dan pengujian program client.py.
+Widya: Membantu dokumentasi, pengujian, dan pengelolaan repository GitHub.
+
+Seluruh anggota bekerja sama dalam menyelesaikan tugas dan memahami cara kerja komunikasi client-server menggunakan Python.
+
+Catatan: Pembagian tugas disesuaikan dengan pekerjaan yang benar-benar dilakukan setiap anggota.

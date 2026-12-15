@@ -1,0 +1,9 @@
+CATATAN PENGUJIAN PROGRAM CLIENT-SERVER
+
+Tujuan Pengujian Memastikan program client dan server dapat berkomunikasi menggunakan protokol TCP.
+Langkah Pengujian
+Menjalankan server.py pada terminal pertama.
+Menjalankan client.py pada terminal kedua.
+Mengirim pesan dari client ke server.
+Hasil Pengujian Pesan yang dikirim client: Halo Server. Balasan dari server: Halo Server.
+Kesimpulan Berdasarkan pengujian, program berhasil mengirim dan menerima pesan dengan baik. Server mengembalikan pesan yang sama seperti yang dikirim oleh client.

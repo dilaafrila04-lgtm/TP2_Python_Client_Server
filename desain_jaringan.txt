@@ -1,0 +1,18 @@
+DESAIN JARINGAN KOMPUTER
+
+Judul: Implementasi Echo Client-Server Menggunakan Python
+
+Tujuan Membuat komunikasi antara client dan server menggunakan protokol TCP.
+Komponen
+Server: Program yang menerima koneksi dan pesan dari client.
+Client: Program yang mengirimkan pesan kepada server.
+Protokol: TCP.
+Bahasa pemrograman: Python.
+Cara Kerja
+Server dijalankan terlebih dahulu.
+Client melakukan koneksi ke server.
+Client mengirimkan pesan kepada server.
+Server menerima pesan dan mengirimkan kembali pesan yang sama.
+Client menampilkan balasan dari server.
+Pengujian Pesan yang dikirim: Halo Server. Balasan yang diterima: Halo Server.
+Kesimpulan Program Echo Client-Server berhasil melakukan komunikasi menggunakan protokol TCP.
